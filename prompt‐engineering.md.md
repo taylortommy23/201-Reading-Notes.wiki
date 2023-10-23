@@ -49,4 +49,57 @@ This ragout sauce is now ready to be served with your favorite pasta, such as sp
 BARD
 ## Teach me a new scale on the guitar.
 
-## https://bard.google.com/chat/d6e0193a6c9c0918
+Teach me a new scale on the guitar.
+View other drafts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Here is a new scale to learn on the guitar: the Hijaz scale. It is a six-note scale that is commonly used in Middle Eastern music, but it can also be used in other genres such as jazz and fusion.
+
+The Hijaz scale is based on the minor pentatonic scale, but it has two additional notes: the raised 4th and the lowered 7th. This gives the scale a unique and exotic sound.
+
+To play the Hijaz scale in the key of A minor, start with the following notes:
+
+A - Bb - C - D# - F - G#
+You can play this scale in a variety of ways, but here is a simple pattern:
+
+E|-0--2--3--5--7--9--10-|
+B|-2--3--5--7--9--10-|
+G|-3--5--7--9--10--12-|
+D|-5--7--9--10--12--14-|
+A|-7--9--10--12--14--16-|
+E|-9--10--12--14--16--17-|
+This pattern covers the entire Hijaz scale in the key of A minor. You can start on any string and play up or down the scale.
+
+Once you have mastered this basic pattern, you can start to experiment with other ways of playing the Hijaz scale. You can try different rhythms, tempos, and articulations. You can also try playing the scale over different chord progressions.
+
+Here are some tips for practicing the Hijaz scale:
+
+Start by playing the scale slowly and evenly. Once you can play it accurately, you can start to increase the tempo.
+Try playing the scale in different positions on the fretboard. This will help you to develop your finger dexterity and learn the notes of the scale all over the neck.
+Experiment with different ways of playing the scale. Try different rhythms, tempos, and articulations.
+Try playing the scale over different chord progressions. This will help you to develop your ear and your understanding of music theory.
+The Hijaz scale is a great scale to learn because it is versatile and can be used in a variety of genres. With a little practice, you will be able to use the Hijaz scale to create unique and interesting melodies.
