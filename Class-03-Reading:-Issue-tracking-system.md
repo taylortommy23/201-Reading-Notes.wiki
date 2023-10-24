@@ -10,3 +10,7 @@
 
 ## How do writing skills and critical thinking skills play a vital role in the work of help desk technicians?
 - Being able to solve any issue having great communication skills is key to taking care of the organization and its customers.
+
+Resources: 
+## https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
+
