@@ -10,7 +10,9 @@ Enabling hidden features in Windows Defender
 Cleaning up the context menu
 Adding custom options to the context menu
 Disabling the lock screen on Windows 10
+
 # What are some common tasks you can perform by editing the Windows Registry?
+-The Windows Registry is a hierarchical database that stores configuration settings and options for the Windows operating system and installed software. 
 
 # Imagine you’re explaining the concept of the Windows Registry to someone who has never used a computer before. How would you make this explanation culturally relevant and relatable to their life experiences or background?
 -It is a guide to help you maneuver through your computer to make life simple. Giving you instructions on the apps installed firewall installed etc. You would use this to essentially help with maintain and fixing your computer also.
